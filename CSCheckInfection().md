@@ -12,8 +12,7 @@ Checks if a zombie player with give player number meets following criterions:
 - Player has appropriate species (CSZombie)
 
 ### Parameters
-- int pnum
-the PlayerNumber of the desired player.
+- ``int pnum`` : the PlayerNumber of the desired player.
 
 ### Return values
 - ``true`` : It means that the zombie player has no problems.
